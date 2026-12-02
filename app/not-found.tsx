@@ -3,7 +3,7 @@ import { ArrowLeft, Link2, Unlink } from "lucide-react";
 
 export default function NotFound() {
   return (
-    <main className="relative flex min-h-[100dvh] flex-col items-center justify-center overflow-hidden bg-[#050505] px-4 py-8 pb-[calc(2rem+env(safe-area-inset-bottom))] text-white sm:py-12">
+    <main className="relative flex min-h-screen min-h-[100dvh] flex-col items-center justify-center overflow-hidden bg-[#050505] px-4 py-8 pt-[calc(2rem+env(safe-area-inset-top))] pb-[calc(2rem+env(safe-area-inset-bottom))] text-white sm:py-12">
       <div className="pointer-events-none absolute inset-0" aria-hidden="true">
         <div className="absolute -left-24 -top-24 h-72 w-72 rounded-full bg-blue-600/15 blur-3xl" />
         <div className="absolute -bottom-32 -right-20 h-80 w-80 rounded-full bg-violet-600/15 blur-3xl" />
@@ -16,7 +16,7 @@ export default function NotFound() {
           className="mb-10 inline-flex items-center gap-2.5"
           aria-label="Pendekin URL beranda"
         >
-          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-white text-slate-950 shadow-lg shadow-blue-500/10">
+          <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-white text-slate-950 shadow-lg shadow-blue-500/10">
             <Link2 className="h-5 w-5" strokeWidth={2.4} />
           </span>
           <span className="text-base font-bold tracking-tight text-white">
@@ -37,7 +37,7 @@ export default function NotFound() {
           </p>
           <Link
             href="/"
-            className="mt-6 inline-flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-white px-6 text-sm font-bold text-slate-950 shadow-lg shadow-white/10 transition hover:bg-blue-500 hover:text-white hover:shadow-blue-500/20 active:scale-[0.99] focus:outline-none focus:ring-4 focus:ring-blue-500/20 sm:w-auto"
+            className="mt-6 inline-flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-white px-6 text-sm font-bold text-slate-950 shadow-lg shadow-white/10 transition hover:bg-blue-700 hover:text-white hover:shadow-blue-500/20 active:scale-[0.99] focus:outline-none focus:ring-4 focus:ring-blue-500/20 sm:w-auto"
           >
             <ArrowLeft className="h-4 w-4" />
             Kembali ke beranda
