@@ -72,7 +72,7 @@ export default function Home() {
   };
 
   return (
-    <main className="relative min-h-[100dvh] overflow-hidden bg-[#050505] text-slate-100">
+    <main className="relative min-h-screen min-h-[100dvh] overflow-hidden bg-[#050505] text-slate-100">
       <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
         <div className="absolute -left-32 -top-32 h-80 w-80 rounded-full bg-blue-600/15 blur-3xl" />
         <div className="absolute right-[-10rem] top-1/3 h-96 w-96 rounded-full bg-violet-600/15 blur-3xl" />
@@ -80,10 +80,10 @@ export default function Home() {
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff06_1px,transparent_1px),linear-gradient(to_bottom,#ffffff06_1px,transparent_1px)] bg-[size:48px_48px] [mask-image:linear-gradient(to_bottom,black,transparent_75%)]" />
       </div>
 
-      <div className="relative mx-auto flex min-h-[100dvh] w-full max-w-7xl flex-col px-4 pb-[env(safe-area-inset-bottom)] sm:px-6 lg:px-8">
+      <div className="relative mx-auto flex min-h-screen min-h-[100dvh] w-full max-w-7xl flex-col px-4 pt-[env(safe-area-inset-top)] pb-[env(safe-area-inset-bottom)] sm:px-6 lg:px-8">
         <header className="flex min-w-0 items-center justify-between gap-3 border-b border-white/10 py-5 sm:py-8">
           <a href="/" className="group flex min-w-0 items-center gap-2.5 sm:gap-3" aria-label="Pendekin URL beranda">
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-white text-slate-950 shadow-lg shadow-white/10 transition-transform group-hover:-rotate-6 sm:h-11 sm:w-11">
+            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-white text-slate-950 shadow-lg shadow-white/10 transition-transform group-hover:-rotate-6 sm:h-11 sm:w-11">
               <Link2 className="h-5 w-5 sm:h-6 sm:w-6" strokeWidth={2.4} />
             </span>
             <span className="truncate text-base font-bold tracking-tight text-white sm:text-lg">pendekin<span className="text-blue-400">.url</span></span>
@@ -122,13 +122,17 @@ export default function Home() {
                       placeholder="https://contoh.com/url-panjang"
                       required
                       autoComplete="url"
+                      autoCapitalize="none"
+                      autoCorrect="off"
+                      spellCheck={false}
+                      enterKeyHint="go"
                       className="h-14 w-full rounded-xl border border-white/10 bg-white/[0.06] pl-12 pr-4 text-sm text-white outline-none transition placeholder:text-slate-500 hover:border-white/20 focus:border-blue-500 focus:bg-white/[0.08] focus:ring-4 focus:ring-blue-500/10"
                     />
                   </div>
                   <button
                     type="submit"
                     disabled={loading}
-                    className="inline-flex h-14 w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 text-sm font-bold text-white shadow-lg shadow-blue-600/20 transition hover:bg-blue-500 hover:shadow-blue-600/30 active:scale-[0.99] focus:outline-none focus:ring-4 focus:ring-blue-500/20 disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto sm:px-6"
+                    className="inline-flex h-14 w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 text-sm font-bold text-white shadow-lg shadow-blue-600/20 transition hover:bg-blue-700 hover:shadow-blue-600/30 active:scale-[0.99] focus:outline-none focus:ring-4 focus:ring-blue-500/20 disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto sm:px-6"
                   >
                     {loading ? <Loader2 className="h-5 w-5 animate-spin" /> : <Zap className="h-4 w-4" />}
                     {loading ? "Memproses" : "Pendekkan"}
@@ -156,7 +160,7 @@ export default function Home() {
                     <button
                       type="button"
                       onClick={handleCopy}
-                      className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white text-slate-950 transition hover:bg-blue-600 hover:text-white active:scale-95 focus:outline-none focus:ring-4 focus:ring-blue-500/20"
+                      className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-white text-slate-950 transition hover:bg-blue-600 hover:text-white active:scale-95 focus:outline-none focus:ring-4 focus:ring-blue-500/20"
                       title={copied ? "Link tersalin" : "Salin link"}
                       aria-label={copied ? "Link tersalin" : "Salin link"}
                     >
