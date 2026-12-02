@@ -223,10 +223,14 @@ export default function Home() {
           </aside>
         </div>
 
-        <footer className="flex flex-col gap-2 border-t border-white/10 py-5 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:py-6">
-          <p>© {new Date().getFullYear()} Pendekin URL</p>
-          <p className="font-medium">Sederhana. Cepat. Profesional.</p>
-        </footer>
+        <footer className="flex flex-col gap-2.5 border-t border-white/10 py-5 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between sm:gap-4 sm:py-6">
+  <p className="text-pretty" suppressHydrationWarning>
+    © {new Date().getFullYear()} Pendekin URL
+  </p>
+  <p className="text-pretty font-medium text-slate-300">
+    Sederhana. Cepat. Profesional.
+  </p>
+</footer>
       </div>
     </main>
   );
